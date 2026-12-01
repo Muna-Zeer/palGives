@@ -22,14 +22,14 @@ export default function YouthDevelopment() {
 
     aboutProgram: isArabic ? 'عن البرنامج' : 'ABOUT THE PROGRAM',
 
-    aboutParagraph1: isArabic
-      ? 'في مؤسسة فلسطين لتمكين الشباب ، نؤمن بأن الشباب هم القوة الدافعة للتنمية المستدامة والتحول الاجتماعي. وقد صُمم برنامج تنمية الشباب وريادة الأعمال لتزويد الشباب بالمهارات والثقة والفرص التي يحتاجون إليها ليصبحوا مستقلين اقتصاديًا وقادة مسؤولين اجتماعيًا.'
-      : 'At PalGives, we believe that youth are the driving force of sustainable development and social transformation. Our Youth Development & Entrepreneurship Program is designed to equip young people with the skills, confidence, and opportunities they need to become economically independent and socially responsible leaders.',
+   aboutParagraph1: isArabic
+      ? 'نؤمن بأن الشباب هم القوة الدافعة للتنمية المستدامة والتحول الاجتماعي. وقد صُمم برنامج تنمية الشباب وريادة الأعمال لتزويد الشباب بالمهارات والثقة والفرص التي يحتاجون إليها ليصبحوا مستقلين اقتصاديًا وقادة مسؤولين اجتماعيًا.'
+      : 'We believe that youth are the driving force of sustainable development and social transformation. Our Youth Development & Entrepreneurship Program is designed to equip young people with the skills, confidence, and opportunities they need to become economically independent and socially responsible leaders.',
 
     aboutParagraph2: isArabic
       ? 'ومن خلال التدريب المنظم والإرشاد والمشاركة العملية، ندعم الشباب في تحويل إمكاناتهم إلى تأثير ملموس داخل مجتمعاتهم.'
-      : 'Through structured training, mentorship, and practical engagement, we support youth in transforming their potential into tangible impact within their communities.',
-
+      : 'Through structured training, mentorship, and hands-on engagement, we support young people in turning their potential into tangible impact within their communities.',
+  
     context: isArabic ? 'السياق' : 'The Context',
 
     challenge: isArabic ? 'التحدي' : 'THE CHALLENGE',
@@ -40,7 +40,7 @@ export default function YouthDevelopment() {
 
     challengeParagraph2: isArabic
       ? 'تعالج مؤسسة فلسطين لتمكين الشباب  هذه الفجوات من خلال نموذج تنموي متكامل يركز على الشباب ومصمم لتحقيق تأثير ملموس على المدى الطويل.'
-      : 'PalGives addresses these gaps through an integrated, youth-centered development model built for tangible long-term impact.',
+      : 'PalGives – Youth Empowerment (Royana) addresses these gaps through an integrated, youth-centered development model built for tangible long-term impact.',
 
     strategy: isArabic ? 'الاستراتيجية' : 'Strategy',
 
@@ -128,7 +128,7 @@ export default function YouthDevelopment() {
 
     expectedIntro: isArabic
       ? 'من خلال هذا البرنامج، تهدف مؤسسة فلسطين لتمكين الشباب  إلى:'
-      : 'Through this program, PalGives aims to:',
+      : 'Through this program, PalGives – Youth Empowerment (Royana) aims to:',
 
     outcome1: isArabic
       ? 'زيادة قابلية الشباب للتوظيف والاستعداد للعمل'
@@ -154,7 +154,7 @@ export default function YouthDevelopment() {
 
     impactIntro: isArabic
       ? 'من خلال الاستثمار في قدرات الشباب وريادة الأعمال، تساهم مؤسسة فلسطين لتمكين الشباب  في:'
-      : 'By investing in youth capacity and entrepreneurship, PalGives contributes to:',
+      : 'By investing in youth capacity and entrepreneurship, PalGives – Youth Empowerment (Royana) contributes to:',
 
     impact1: isArabic
       ? 'الحد من بطالة الشباب'
@@ -235,7 +235,7 @@ export default function YouthDevelopment() {
         <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           <div className="relative h-72 sm:h-80 w-full rounded-2xl overflow-hidden shadow-xl border-4 border-white">
             <Image
-              src="/images/programs/youth11.jpg"
+              src="/images/programs/youth-empower-1.jpg"
               alt={isArabic ? 'ورشة عمل للشباب' : 'Youth workshop'}
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
@@ -314,7 +314,7 @@ export default function YouthDevelopment() {
 
           <div className="relative h-72 sm:h-96 w-full rounded-2xl overflow-hidden shadow-lg border border-slate-200 order-1 md:order-2">
             <Image
-              src="/images/programs/youth20.jpg"
+              src="/images/programs/youth-image-1.jpg"
               alt={
                 isArabic
                   ? 'جلسة تدريب للشباب'

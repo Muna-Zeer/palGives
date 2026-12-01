@@ -190,7 +190,7 @@ export default function MentalHealthFamilySupport() {
               className="text-slate-900 notranslate"
               translate="no"
             >
-              PalGives
+              PalGives – Youth Empowerment (Royana)
             </strong>{' '}
 
             {content.overviewText}

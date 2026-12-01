@@ -20,7 +20,7 @@ export default function HomePage() {
 
     donateNow: isArabic ? 'تبرع الآن' : 'Donate Now',
 
-    aboutTitle: isArabic ? 'من نحن' : 'About Us',
+    aboutTitle: isArabic ? ' فريقنا' : 'Our Team',
     aboutText: isArabic
       ? 'مؤسسة فلسطين لتمكين الشباب  هي منظمة شبابية غير ربحية تسعى إلى تمكين الشباب في مختلف المجالات من خلال تعزيز القيادة الفعالة، وبناء القدرات، وتنفيذ مبادرات مجتمعية هادفة، بهدف إعداد جيل شاب واعٍ وقادر على إحداث تغيير إيجابي في مجتمعاته.'
       : 'is a non-profit youth organization that seeks to empower young people in various fields by promoting effective leadership, building capacity, and implementing meaningful community initiatives, with the aim of preparing a conscious young generation capable of bringing about positive change in their communities.',
@@ -155,7 +155,7 @@ export default function HomePage() {
             className="text-4xl sm:text-6xl md:text-7xl font-black tracking-[0.25em] uppercase text-white notranslate drop-shadow-md"
             translate="no"
           >
-            PALGIVES
+           PalGives – Youth Empowerment (Royana) 
           </h1>
 
           {/* Subtitle */}
@@ -209,7 +209,7 @@ export default function HomePage() {
             className="font-semibold notranslate"
             translate="no"
           >
-            {isArabic ? 'مؤسسة فلسطين لتمكين الشباب ' : 'PalGives'}
+            {isArabic ? 'مؤسسة فلسطين لتمكين الشباب ' : 'PalGives – Youth Empowerment (Royana)'}
           </span>{' '}
           {content.aboutText}
         </p>

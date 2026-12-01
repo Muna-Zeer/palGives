@@ -61,7 +61,7 @@ export default function ContactPage() {
 
     copyright: isArabic
       ? 'مبادرة تمكين الشباب. جميع الحقوق محفوظة. -2024–2026 مؤسسة فلسطين لتمكين الشباب  ©'
-      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives ©',
+      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives – Youth Empowerment (Royana) ©',
   };
 
   return (

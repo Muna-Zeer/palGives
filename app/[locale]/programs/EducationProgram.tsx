@@ -26,9 +26,9 @@ export default function EducationProgram() {
       ? 'في'
       : 'At',
 
-    overviewText: isArabic
-      ? 'مؤسسة فلسطين لتمكين الشباب نؤمن بأن كل طفل وشاب يستحق الوصول إلى تعليم جيد يلهم الفضول والإبداع والثقة. يعمل برنامج التعليم لدينا على تزويد المتعلمين بالمهارات الأكاديمية والرقمية ومهارات الحياة الأساسية، وإعدادهم للنجاح في المدرسة والعمل والحياة.'
-      : ', we believe that every child and young person deserves access to quality education that inspires curiosity, creativity, and confidence. Our',
+ overviewText: isArabic
+      ? 'نؤمن بأن كل طفل وشاب يستحق الوصول إلى تعليم جيد يلهم الفضول والإبداع والثقة. يعمل برنامج التعليم لدينا على تزويد المتعلمين بالمهارات الأكاديمية والرقمية ومهارات الحياة الأساسية، وإعدادهم للنجاح في المدرسة والعمل والحياة.'
+      : 'We believe that every child and young person deserves access to quality education that inspires curiosity, creativity, and confidence. Our',
 
     educationProgram: isArabic
       ? 'برنامج التعليم'
@@ -37,7 +37,6 @@ export default function EducationProgram() {
     overviewEnding: isArabic
       ? 'يزود المتعلمين بالمهارات الأكاديمية والرقمية ومهارات الحياة الأساسية، ويهيئهم للنجاح في المدرسة والعمل والحياة.'
       : 'equips learners with essential academic, digital, and life skills—preparing them to succeed in school, work, and life.',
-
     whyItMatters: isArabic ? 'لماذا هذا مهم؟' : 'WHY IT MATTERS',
 
     academicPerformance: isArabic
@@ -94,7 +93,7 @@ export default function EducationProgram() {
 
     impactIntro: isArabic
       ? 'من خلال هذا البرنامج، تساعد مؤسسة فلسطين لتمكين الشباب  الشباب على:'
-      : 'Through this program, PalGives helps youth:',
+      : 'Through this program, PalGives – Youth Empowerment (Royana) helps youth:',
 
     improveAcademic: isArabic
       ? 'تحسين النتائج الأكاديمية وتعزيز الثقة بالنفس.'
@@ -122,7 +121,7 @@ export default function EducationProgram() {
 
     joinDescription: isArabic
       ? 'ادعم مؤسسة فلسطين لتمكين الشباب  في خلق مستقبل أكثر إشراقًا للشباب الفلسطيني. تساهم مساهمتك في تمكين الأطفال من التعلم والنمو واكتشاف كامل إمكاناتهم، طالبًا بعد طالب.'
-      : 'Support PalGives in creating brighter futures for Palestinian youth. Your contribution empowers children to learn, grow, and unlock their full potential—one student at a time.',
+      : 'Support PalGives – Youth Empowerment (Royana) in creating brighter futures for Palestinian youth. Your contribution empowers children to learn, grow, and unlock their full potential—one student at a time.',
 
     learnGrow: isArabic
       ? 'التعلم والنمو واكتشاف كامل إمكاناتهم'
@@ -188,7 +187,7 @@ export default function EducationProgram() {
                 className="font-bold text-slate-900 notranslate"
                 translate="no"
               >
-                PalGives
+                PalGives – Youth Empowerment (Royana)
               </span>
 
               {content.overviewText}
@@ -238,7 +237,7 @@ export default function EducationProgram() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-16 items-center">
             <div className="relative h-72 sm:h-96 w-full rounded-2xl overflow-hidden shadow-xl border-4 border-white">
               <Image
-                src="/images/programs/youth22.jpg"
+                src="/images/programs/education-image-1.jpg"
                 alt={
                   isArabic
                     ? 'جلسة تعليمية تفاعلية'
@@ -367,7 +366,7 @@ export default function EducationProgram() {
                 className="font-bold text-slate-900 notranslate"
                 translate="no"
               >
-                PalGives
+                PalGives – Youth Empowerment (Royana)
               </span>
 
               {isArabic

@@ -32,7 +32,7 @@ export default function Navbar() {
 
   const translations = {
     home: isArabic ? 'الرئيسية' : 'Home',
-    about: isArabic ? 'من نحن' : 'About Us',
+    about: isArabic ? 'فريقنا ' : 'Our Team',
     donate: isArabic ? 'تبرع الآن' : 'Donate Now',
     programs: isArabic ? 'البرامج' : 'Programs',
     contact: isArabic ? 'اتصل بنا' : 'Contact Us',
@@ -97,7 +97,7 @@ export default function Navbar() {
 
             {/* About */}
             <Link
-              href={localizedHref('/about')}
+              href={localizedHref('/our-team')}
               onClick={closeMenus}
               className="hover:text-[#F3D03E] transition-colors"
             >
@@ -295,7 +295,7 @@ export default function Navbar() {
 
           {/* About */}
           <Link
-            href={localizedHref('/about')}
+            href={localizedHref('/our-team')}
             onClick={closeMenus}
             className="block text-slate-800 font-bold py-2 border-b border-slate-100 hover:text-amber-500 transition-colors"
           >

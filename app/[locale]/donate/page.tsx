@@ -14,7 +14,7 @@ export default function DonatePage() {
       ? 'نؤمن في'
       : 'At',
 
-    introOrganization: 'PalGives – Harmony, Action, Leading',
+    introOrganization: 'PalGives – Youth Empowerment (Royana)',
 
     introDescription: isArabic
       ? 'أن كل مساهمة، مهما كانت صغيرة، يمكن أن تحدث تغييرًا ملموسًا. يساعد تبرعكم في تمكين الشباب، ودعم التعليم، وتعزيز المبادرات المجتمعية، وتشجيع التنمية المستدامة.'
@@ -22,7 +22,7 @@ export default function DonatePage() {
 
     whySupport: isArabic
       ? 'لماذا تدعم مؤسسة فلسطين لتمكين الشباب ؟ '
-      : 'WHY SUPPORT PALGIVES?',
+      : 'WHY SUPPORT PalGives – Youth Empowerment (Royana)?',
 
     directSupport: isArabic
       ? 'دعم مباشر لبرامج الشباب والمجتمع'
@@ -114,7 +114,7 @@ export default function DonatePage() {
 
     copyright: isArabic
       ? 'مبادرة تمكين الشباب. جميع الحقوق محفوظة. -2024–2026 مؤسسة فلسطين لتمكين الشباب  ©'
-      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives ©',
+      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives – Youth Empowerment (Royana) ©',
   };
 
   return (
@@ -149,7 +149,7 @@ export default function DonatePage() {
         </div>
       </section>
 
-      {/* 3. WHY SUPPORT PALGIVES? */}
+      {/* 3. WHY SUPPORT PalGives – Youth Empowerment (Royana)? */}
       <section className="bg-[#F3D03E] py-20 sm:py-24 px-6 sm:px-12 text-slate-900">
         <div className="max-w-4xl mx-auto space-y-6">
           <h2

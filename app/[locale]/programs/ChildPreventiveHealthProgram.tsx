@@ -6,7 +6,7 @@ import { useLanguage } from '../../../context/LanguageContext';
 export default function ChildPreventiveHealthProgram() {
   const { isArabic } = useLanguage();
 
-  const content = {
+const content = {
     impactProgram: isArabic ? 'برنامج مؤثر' : 'Impact Program',
 
     title: isArabic
@@ -80,52 +80,76 @@ export default function ChildPreventiveHealthProgram() {
     programPillars: isArabic ? 'ركائز البرنامج' : 'Program Pillars',
 
     pillar1: isArabic
-      ? '1. الفحوصات والتشخيص المبكر'
-      : '1. Early Screenings & Diagnostics',
+      ? '1. الزيارات المنزلية والمتابعة الطبية الدورية'
+      : '1. Home Visits & Periodic Medical Follow-up',
 
     pillar1Item1: isArabic
-      ? 'فحوصات دورية للنظر والأسنان والفحص البدني العام'
-      : 'Routine vision, dental, and general physical checkups',
+      ? 'تنفيذ زيارات منزلية للمرضى مرة كل 14 يوماً.'
+      : 'Conducting home visits for patients once every 14 days.',
 
     pillar1Item2: isArabic
-      ? 'الكشف المبكر عن التأخر في النمو'
-      : 'Early detection of developmental delays',
+      ? 'إجراء الفحوصات الطبية الأساسية داخل منازل المرضى وفق الإمكانيات المتاحة.'
+      : 'Performing basic medical checkups inside patients’ homes according to available capabilities.',
 
     pillar1Item3: isArabic
-      ? 'أنظمة إحالة للحصول على رعاية متخصصة للأطفال'
-      : 'Referral systems for specialized pediatric care',
+      ? 'متابعة الحالة الصحية وتوثيق التغيرات والاحتياجات الطبية.'
+      : 'Monitoring health conditions and documenting medical changes and needs.',
+
+    pillar1Item4: isArabic
+      ? 'توفير بعض الأدوية الأساسية وفق الاحتياج والتوافر وبالتنسيق مع المختصين.'
+      : 'Providing essential medications based on need and availability in coordination with specialists.',
+
+    pillar1Item5: isArabic
+      ? 'إحالة الحالات التي تحتاج إلى رعاية أو تدخل طبي متخصص.'
+      : 'Referring cases that require specialized medical care or intervention.',
 
     pillar2: isArabic
-      ? '2. الدعم الغذائي والعافية'
-      : '2. Nutritional Support & Wellness',
+      ? '2. الأيام الطبية المجانية والخدمات الصحية المتخصصة'
+      : '2. Free Medical Days & Specialized Health Services',
 
     pillar2Item1: isArabic
-      ? 'إعداد خطط غذائية مخصصة والاستشارات الغذائية'
-      : 'Customized meal planning and dietary counseling',
+      ? 'تنظيم أيام طبية مجانية تستهدف المرضى وأفراد أسرهم.'
+      : 'Organizing free medical days targeting patients and their family members.',
 
     pillar2Item2: isArabic
-      ? 'توزيع الفيتامينات الأساسية والعناصر الغذائية الدقيقة'
-      : 'Distribution of essential vitamins and micronutrients',
+      ? 'توفير الفحوصات الطبية والاستشارات الصحية المجانية.'
+      : 'Providing free medical examinations and health consultations.',
 
     pillar2Item3: isArabic
-      ? 'متابعة مراحل النمو والصحة البدنية'
-      : 'Monitoring growth milestones and physical health',
+      ? 'استقطاب أطباء من تخصصات طبية مختلفة وفق احتياجات المرضى.'
+      : 'Attracting doctors from various medical specialties according to patient needs.',
+
+    pillar2Item4: isArabic
+      ? 'المساهمة في توفير الأدوية اللازمة للمرضى وفق الإمكانيات المتاحة.'
+      : 'Contributing to providing necessary medications for patients within available resources.',
+
+    pillar2Item5: isArabic
+      ? 'تسهيل الوصول إلى التخصصات والخدمات الطبية التي يصعب على المرضى الحصول عليها.'
+      : 'Facilitating access to medical specialties and services that are difficult for patients to obtain.',
 
     pillar3: isArabic
-      ? '3. نظافة الأسرة والتثقيف الصحي'
-      : '3. Family Hygiene & Health Education',
+      ? '3. التثقيف الصحي والدعم الأسري والوقاية'
+      : '3. Health Education, Family Support & Prevention',
 
     pillar3Item1: isArabic
-      ? 'ورشات تفاعلية حول عادات النظافة الشخصية'
-      : 'Interactive workshops on personal hygiene habits',
+      ? 'تقديم التوعية الصحية للمرضى وأسرهم حول كيفية التعامل مع الحالات المرضية.'
+      : 'Providing health awareness to patients and their families on how to manage medical conditions.',
 
     pillar3Item2: isArabic
-      ? 'إرشاد الوالدين للتعامل مع أمراض الطفولة الشائعة'
-      : 'Parental guidance for managing common childhood illnesses',
+      ? 'تنظيم جلسات إرشادية حول الوقاية من الأمراض والمضاعفات الصحية.'
+      : 'Organizing guidance sessions on preventing diseases and health complications.',
 
     pillar3Item3: isArabic
-      ? 'حملات مجتمعية للتوعية بالصحة والنظافة'
-      : 'Community-driven sanitation and health awareness campaigns',
+      ? 'تعزيز دور الأسرة في متابعة الحالة الصحية وتقديم الرعاية اليومية.'
+      : 'Strengthening the family’s role in monitoring health conditions and providing daily care.',
+
+    pillar3Item4: isArabic
+      ? 'نشر الوعي بأهمية الفحوصات الدورية والالتزام بالعلاج.'
+      : 'Spreading awareness about the importance of periodic checkups and treatment adherence.',
+
+    pillar3Item5: isArabic
+      ? 'تعزيز السلوكيات الصحية والنظافة الشخصية والتغذية السليمة.'
+      : 'Promoting healthy behaviors, personal hygiene, and proper nutrition.',
 
     protectChildren: isArabic
       ? 'احمِ صحة الأطفال في فلسطين'
@@ -141,9 +165,8 @@ export default function ChildPreventiveHealthProgram() {
 
     copyright: isArabic
       ? 'مبادرة تمكين الشباب. جميع الحقوق محفوظة. -2024–2026 مؤسسة فلسطين لتمكين الشباب  ©'
-      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives ©',
+      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives – Youth Empowerment (Royana) ©',
   };
-
   const donateHref = isArabic ? '/ar/donate' : '/en/donate';
 
   return (
@@ -189,7 +212,7 @@ export default function ChildPreventiveHealthProgram() {
               className="text-slate-900 notranslate"
               translate="no"
             >
-              PalGives
+              PalGives – Youth Empowerment (Royana)
             </strong>{' '}
             {content.overviewDescription}
           </p>
@@ -204,7 +227,7 @@ export default function ChildPreventiveHealthProgram() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-16 items-center">
             <div className="relative h-72 sm:h-96 w-full rounded-2xl overflow-hidden shadow-xl border-4 border-white">
               <Image
-                src="/images/programs/child2.jpg"
+                src="/images/programs/Preventive-health.jpg"
                 alt={
                   isArabic
                     ? 'فحص صحي للأطفال'
@@ -235,7 +258,7 @@ export default function ChildPreventiveHealthProgram() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-16 items-center pt-16 border-t border-slate-900/20">
             <div className="relative h-72 sm:h-96 w-full rounded-2xl overflow-hidden shadow-xl border-4 border-white order-2 md:order-1">
               <Image
-                src="/images/programs/child7.jpg"
+                src="/images/programs/health-preventive-1.jpg"
                 alt={
                   isArabic
                     ? 'ورشة حول التغذية والصحة'
@@ -283,7 +306,7 @@ export default function ChildPreventiveHealthProgram() {
             <div className="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
               <div className="relative h-60 w-full">
                 <Image
-                  src="/images/programs/child8.jpg"
+                  src="/images/programs/health-pilar-1.jpg"
                   alt={
                     isArabic
                       ? 'الفحص الطبي المبكر'
@@ -304,6 +327,8 @@ export default function ChildPreventiveHealthProgram() {
                   <li>{content.pillar1Item1}</li>
                   <li>{content.pillar1Item2}</li>
                   <li>{content.pillar1Item3}</li>
+                  <li>{content.pillar1Item3}</li>
+                  <li>{content.pillar1Item3}</li>
                 </ul>
               </div>
             </div>
@@ -312,7 +337,7 @@ export default function ChildPreventiveHealthProgram() {
             <div className="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
               <div className="relative h-60 w-full">
                 <Image
-                  src="/images/programs/child-health-8.jpg"
+                  src="/images/programs/Preventive-health.jpg"
                   alt={
                     isArabic
                       ? 'الدعم الغذائي'
@@ -333,6 +358,8 @@ export default function ChildPreventiveHealthProgram() {
                   <li>{content.pillar2Item1}</li>
                   <li>{content.pillar2Item2}</li>
                   <li>{content.pillar2Item3}</li>
+                  <li>{content.pillar2Item3}</li>
+                  <li>{content.pillar2Item3}</li>
                 </ul>
               </div>
             </div>
@@ -341,7 +368,7 @@ export default function ChildPreventiveHealthProgram() {
             <div className="bg-slate-50 border border-slate-200 rounded-2xl overflow-hidden shadow-sm flex flex-col">
               <div className="relative h-60 w-full overflow-hidden">
                 <Image
-                  src="/images/programs/Besan-3-img.jpg"
+                  src="/images/programs/health-pilar-2.jpg"
                   alt={
                     isArabic
                       ? 'التثقيف الصحي'
@@ -361,6 +388,8 @@ export default function ChildPreventiveHealthProgram() {
                 <ul className="space-y-2 text-xs sm:text-sm text-slate-600 list-disc list-inside">
                   <li>{content.pillar3Item1}</li>
                   <li>{content.pillar3Item2}</li>
+                  <li>{content.pillar3Item3}</li>
+                  <li>{content.pillar3Item3}</li>
                   <li>{content.pillar3Item3}</li>
                 </ul>
               </div>

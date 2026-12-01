@@ -23,10 +23,10 @@ const translationGlossary: Record<string, Record<string, string>> = {
     Home: 'الرئيسية',
     home: 'الرئيسية',
 
-    'ABOUT US': 'من نحن',
-    'About Us': 'من نحن',
-    'About us': 'من نحن',
-    'about us': 'من نحن',
+    'OUR TEAM': 'فريقنا',
+    'Our Team': 'فريقنا',
+    'Our team': 'فريقنا',
+    'our team': 'فريقنا',
 
     'CONTACT US': 'تواصل معنا',
     'Contact Us': 'تواصل معنا',
@@ -68,15 +68,28 @@ const translationGlossary: Record<string, Record<string, string>> = {
     'Join Us': 'انضم إلينا',
 
     'SUPPORT US': 'ادعمنا',
-    'Support Us': 'ادعمنا',
+    'Support Us': 'ادعمنا',// Official Organization Name
+    'PALGIVES': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+    'PalGives': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+    'palgives': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
 
-  'PALGIVES': 'مؤسسة فلسطين لتمكين الشباب  ',
-  'PalGives': 'مؤسسة فلسطين لتمكين الشباب ',
-  'palgives': 'مؤسسة فلسطين لتمكين الشباب ',
+    'PALGIVES FOUNDATION': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+    'PalGives Foundation': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+    'palgives foundation': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
 
-  'PALGIVES FOUNDATION': 'مؤسسة فلسطين لتمكين الشباب ',
-  'PalGives Foundation': 'مؤسسة فلسطين لتمكين الشباب ',
-  'palgives foundation': 'مؤسسة فلسطين لتمكين الشباب ',
+    'PALGIVES – YOUTH EMPOWERMENT (ROYANA)': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+    'PalGives – Youth Empowerment (Royana)': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+    'palgives – youth empowerment (royana)': 'مؤسسة بال غيفز لتمكين الشباب (رويانا)',
+
+    // Legal Name
+    'ROYANA CHARITABLE ASSOCIATION': 'جمعية رويانا الخيرية',
+    'Royana Charitable Association': 'جمعية رويانا الخيرية',
+    'royana charitable association': 'جمعية رويانا الخيرية',
+
+    // Slogan
+    'PARTNERSHIP. LEADERSHIP. ACTION.': 'شراكة. قيادة. عمل.',
+    'Partnership. Leadership. Action.': 'شراكة. قيادة. عمل.',
+    'partnership. leadership. action.': 'شراكة. قيادة. عمل.',
 
     // Team roles
     'Director of the Medical Committee': 'مديرة اللجنة الطبية',

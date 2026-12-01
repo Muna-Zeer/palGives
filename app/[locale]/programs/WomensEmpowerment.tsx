@@ -12,12 +12,11 @@ export default function WomensEmpowerment() {
 
     title: isArabic
       ? 'تمكين المرأة'
-      : "WOMEN'S EMPOWERMENT",
+      : "Women's Empowerment",
 
     description: isArabic
       ? 'تعزيز القدرات الشخصية والمهنية والاجتماعية للنساء الفلسطينيات لدعم الاستقلال الاقتصادي والقيادة.'
       : 'Strengthening the personal, professional, and social capacities of Palestinian women to foster economic independence and leadership.',
-
     overview: isArabic ? 'نظرة عامة' : 'Overview',
 
     overviewTitle: isArabic
@@ -25,9 +24,8 @@ export default function WomensEmpowerment() {
       : 'Building Leadership & Resilience',
 
     overviewText: isArabic
-      ? 'يهدف برنامج تمكين المرأة في مؤسسة فلسطين لتمكين الشباب  إلى دعم النساء في فلسطين من خلال تعزيز قدراتهن الشخصية والمهنية والاجتماعية، وتمكينهن من المشاركة الفاعلة في الحياة الاقتصادية والاجتماعية.'
-      : "The Women's Empowerment program at PalGives aims to support women in Palestine by enhancing their personal, professional, and social capacities, enabling them to actively participate in economic and social life.",
-
+      ? 'يهدف برنامج تمكين المرأة إلى دعم النساء في فلسطين من خلال تعزيز قدراتهن الشخصية والمهنية والاجتماعية، وتمكينهن من المشاركة الفاعلة في الحياة الاقتصادية والاجتماعية.'
+      : "The Women's Empowerment program aims to support women in Palestine by enhancing their personal, professional, and social capacities, enabling them to actively participate in economic and social life.",
     programGoals: isArabic ? 'أهداف البرنامج' : 'PROGRAM GOALS',
 
     goal1: isArabic
@@ -211,7 +209,7 @@ export default function WomensEmpowerment() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-12 sm:gap-16 items-center pt-16 border-t border-slate-300/60">
             <div className="relative h-72 sm:h-96 w-full rounded-2xl overflow-hidden shadow-lg border border-slate-200 order-2 md:order-1">
               <Image
-                src="/images/programs/youth14.jpg"
+                src="/images/programs/women-impact-1.jpg"
                 alt={
                   isArabic
                     ? 'مشاركات في ورشة نسائية'
