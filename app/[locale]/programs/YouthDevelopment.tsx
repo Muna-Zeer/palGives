@@ -39,9 +39,8 @@ export default function YouthDevelopment() {
       : 'Young people in Palestine face significant challenges, including high unemployment rates, limited access to economic opportunities, and restricted exposure to entrepreneurial ecosystems. Many lack access to structured mentorship, professional networks, and startup support systems.',
 
     challengeParagraph2: isArabic
-      ? 'تعالج مؤسسة فلسطين لتمكين الشباب  هذه الفجوات من خلال نموذج تنموي متكامل يركز على الشباب ومصمم لتحقيق تأثير ملموس على المدى الطويل.'
+      ? 'تعالج مؤسسة بال غيفز لتمكين الشباب (رويانا) هذه الفجوات من خلال نموذج تنموي متكامل يركز على الشباب ومصمم لتحقيق تأثير ملموس على المدى الطويل.'
       : 'PalGives – Youth Empowerment (Royana) addresses these gaps through an integrated, youth-centered development model built for tangible long-term impact.',
-
     strategy: isArabic ? 'الاستراتيجية' : 'Strategy',
 
     ourApproach: isArabic ? 'نهجنا' : 'OUR APPROACH',
@@ -126,10 +125,9 @@ export default function YouthDevelopment() {
       ? 'النتائج المتوقعة'
       : 'EXPECTED OUTCOMES',
 
-    expectedIntro: isArabic
-      ? 'من خلال هذا البرنامج، تهدف مؤسسة فلسطين لتمكين الشباب  إلى:'
+  expectedIntro: isArabic
+      ? 'من خلال هذا البرنامج، تهدف مؤسسة بال غيفز لتمكين الشباب (رويانا) إلى:'
       : 'Through this program, PalGives – Youth Empowerment (Royana) aims to:',
-
     outcome1: isArabic
       ? 'زيادة قابلية الشباب للتوظيف والاستعداد للعمل'
       : 'Increase youth employability and job readiness',
@@ -152,10 +150,9 @@ export default function YouthDevelopment() {
 
     impactVision: isArabic ? 'رؤية الأثر' : 'IMPACT VISION',
 
-    impactIntro: isArabic
-      ? 'من خلال الاستثمار في قدرات الشباب وريادة الأعمال، تساهم مؤسسة فلسطين لتمكين الشباب  في:'
+ impactIntro: isArabic
+      ? 'من خلال الاستثمار في قدرات الشباب وريادة الأعمال، تساهم مؤسسة بال غيفز لتمكين الشباب (رويانا) في:'
       : 'By investing in youth capacity and entrepreneurship, PalGives – Youth Empowerment (Royana) contributes to:',
-
     impact1: isArabic
       ? 'الحد من بطالة الشباب'
       : 'Reducing youth unemployment',

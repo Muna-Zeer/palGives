@@ -18,7 +18,7 @@ export default function TeamPage() {
   const { isArabic } = useLanguage();
 
   const teamMembers: TeamMember[] = [
-    {
+  {
       id: 1,
       name: 'Dr. Bisan Sarahneh',
       nameAr: 'د. بيسان سرحانه',
@@ -27,10 +27,9 @@ export default function TeamPage() {
       description:
         'Director of the Medical Committee at PalGives – Youth Empowerment (Royana), overseeing medical and health-related activities and supporting quality healthcare services for children, youth, and the local community.',
       descriptionAr:
-        'مديرة اللجنة الطبية في مؤسسة مؤسسة فلسطين لتمكين الشباب ، وتشرف على الأنشطة الطبية والصحية، وتساهم في توفير خدمات رعاية صحية عالية الجودة للأطفال والشباب والمجتمع المحلي.',
+        'مديرة اللجنة الطبية في مؤسسة بال غيفز لتمكين الشباب (رويانا)، وتشرف على الأنشطة الطبية والصحية، وتساهم في توفير خدمات رعاية صحية عالية الجودة للأطفال والشباب والمجتمع المحلي.',
       image: '/images/teamMembers/Bisan.png',
     },
-
 
     {
       id: 2,
@@ -41,10 +40,9 @@ export default function TeamPage() {
       description:
         'General Director of PalGives – Youth Empowerment (Royana), leading the organization’s overall management, strategic planning, program development, and partnerships while strengthening its impact in youth empowerment and community development.',
       descriptionAr:
-        'يقود الإدارة العامة لمؤسسة PalGives – Youth Empowerment (Royana)، ويشرف على التخطيط الاستراتيجي وتطوير البرامج والمبادرات، وبناء الشراكات، وتعزيز أثر المؤسسة في مجال تمكين الشباب والتنمية المجتمعية.',
+        'يقود الإدارة العامة لمؤسسة بال غيفز لتمكين الشباب (رويانا)، ويشرف على التخطيط الاستراتيجي وتطوير البرامج والمبادرات، وبناء الشراكات، وتعزيز أثر المؤسسة في مجال تمكين الشباب والتنمية المجتمعية.',
       image: '/images/teamMembers/Khalil-abu-kamel.png',
     },
-
 
     {
       id: 3,
@@ -55,20 +53,20 @@ export default function TeamPage() {
       description:
         'Northern Area Coordinator at PalGives – Youth Empowerment (Royana), responsible for coordinating activities and initiatives in the northern region and supporting children, youth, and local communities to ensure programs reach beneficiaries effectively.',
       descriptionAr:
-        'منسقة المنطقة الشمالية في مؤسسة مؤسسة فلسطين لتمكين الشباب ، وهي مسؤولة عن تنسيق الأنشطة والمبادرات في المنطقة الشمالية، ودعم الأطفال والشباب والمجتمعات المحلية، وضمان وصول البرامج إلى المستفيدين بفعالية.',
+        'منسقة المنطقة الشمالية في مؤسسة بال غيفز لتمكين الشباب (رويانا)، وهي مسؤولة عن تنسيق الأنشطة والمبادرات في المنطقة الشمالية، ودعم الأطفال والشباب والمجتمعات المحلية، وضمان وصول البرامج إلى المستفيدين بفعالية.',
       image: '/images/teamMembers/Aya.png',
     },
 
-   {
+    {
       id: 4,
       name: 'Mr. Anas Abu Joudeh',
       nameAr: 'السيد أنس أبو جودة',
       role: 'Operations & Institutional Coordination Manager',
       roleAr: 'مدير العمليات والتنسيق المؤسسي',
       description:
-        "Contributes to supporting the general management of PalGives – Youth Empowerment (Royana) – Youth Empowerment, overseeing and coordinating administrative and institutional operations, contributing to the organization and implementation of programs and initiatives, and enhancing communication and coordination between work teams and partners, in a way that supports institutional work efficiency and achieves the organization's goals.",
+        "Contributes to supporting the general management of PalGives – Youth Empowerment (Royana), overseeing and coordinating administrative and institutional operations, contributing to the organization and implementation of programs and initiatives, and enhancing communication and coordination between work teams and partners, in a way that supports institutional work efficiency and achieves the organization's goals.",
       descriptionAr:
-        'يساهم في دعم الإدارة العامة لمؤسسة PalGives – Youth Empowerment (Royana) – Youth Empowerment، ويتولى متابعة وتنسيق العمليات الإدارية والمؤسسية، والمساهمة في تنظيم وتنفيذ البرامج والمبادرات، وتعزيز التواصل والتنسيق بين فرق العمل والشركاء، بما يدعم كفاءة العمل المؤسسي وتحقيق أهداف المؤسسة.',
+        'يساهم في دعم الإدارة العامة لمؤسسة بال غيفز لتمكين الشباب (رويانا)، ويتولى متابعة وتنسيق العمليات الإدارية والمؤسسية، والمساهمة في تنظيم وتنفيذ البرامج والمبادرات، وتعزيز التواصل والتنسيق بين فرق العمل والشركاء، بما يدعم كفاءة العمل المؤسسي وتحقيق أهداف المؤسسة.',
       image: '/images/teamMembers/Anas.png',
     },
 
@@ -81,10 +79,9 @@ export default function TeamPage() {
       description:
         'A volunteer at PalGives – Youth Empowerment (Royana) specializing in training and team supervision, contributing his experience to developing the skills of children and youth and supporting teams implementing projects.',
       descriptionAr:
-        'متطوع في مؤسسة مؤسسة فلسطين لتمكين الشباب  متخصص في التدريب والإشراف على الفرق، ويساهم بخبرته في تطوير مهارات الأطفال والشباب ودعم الفرق التي تنفذ المشاريع.',
+        'متطوع في مؤسسة بال غيفز لتمكين الشباب (رويانا) متخصص في التدريب والإشراف على الفرق، ويساهم بخبرته في تطوير مهارات الأطفال والشباب ودعم الفرق التي تنفذ المشاريع.',
       image: '/images/teamMembers/Ammar.png',
     },
-
 
     {
       id: 6,
@@ -95,11 +92,9 @@ export default function TeamPage() {
       description:
         'Contributes her medical expertise as a volunteer with the Medical Committee at PalGives – Youth Empowerment (Royana), supporting the organization’s health initiatives and activities for youth and the community.',
       descriptionAr:
-        'تساهم بخبرتها الطبية كمتطوعة ضمن اللجنة الطبية في مؤسسة PalGives – Youth Empowerment (Royana) – لتمكين الشباب، وتدعم المبادرات والأنشطة الصحية التي تنفذها المؤسسة لخدمة الشباب والمجتمع.',
+        'تساهم بخبرتها الطبية كمتطوعة ضمن اللجنة الطبية في مؤسسة بال غيفز لتمكين الشباب (رويانا)، وتدعم المبادرات والأنشطة الصحية التي تنفذها المؤسسة لخدمة الشباب والمجتمع.',
       image: '/images/teamMembers/Halimah.png',
     },
-
-
 
     {
       id: 7,
@@ -110,10 +105,9 @@ export default function TeamPage() {
       description:
         'An ambitious young Jerusalemite volunteering with the Community Committee at PalGives – Youth Empowerment (Royana). He contributes his energy and skills to community projects and initiatives that support and empower youth and children locally.',
       descriptionAr:
-        'شاب مقدسي طموح يتطوع في لجنة المجتمع المحلي في مؤسسة مؤسسة فلسطين لتمكين الشباب ، ويساهم بجهده ومهاراته في دعم المشاريع والمبادرات المجتمعية وتمكين الشباب والأطفال على المستوى المحلي.',
+        'شاب مقدسي طموح يتطوع في لجنة المجتمع المحلي في مؤسسة بال غيفز لتمكين الشباب (رويانا)، ويساهم بجهده ومهاراته في دعم المشاريع والمبادرات المجتمعية وتمكين الشباب والأطفال على المستوى المحلي.',
       image: '/images/teamMembers/Khalil.png',
     },
-
 
     {
       id: 8,
@@ -122,13 +116,11 @@ export default function TeamPage() {
       role: 'Public Relations Officer',
       roleAr: 'مسؤولة العلاقات العامة',
       description:
-        'Contributes to building and strengthening PalGives – Youth Empowerment (Royana)’ relationships with partners, institutions, and the local community, coordinating communication and engagement to support the organization’s programs and initiatives and strengthen its community presence.',
+        'Contributes to building and strengthening PalGives – Youth Empowerment (Royana)’s relationships with partners, institutions, and the local community, coordinating communication and engagement to support the organization’s programs and initiatives and strengthen its community presence.',
       descriptionAr:
-        'تساهم في بناء وتعزيز علاقات مؤسسة PalGives – Youth Empowerment (Royana) – لتمكين الشباب مع الشركاء والمؤسسات والمجتمع المحلي، والتنسيق والتواصل بما يدعم برامج المؤسسة ومبادراتها ويعزز حضورها المجتمعي.',
+        'تساهم في بناء وتعزيز علاقات مؤسسة بال غيفز لتمكين الشباب (رويانا) مع الشركاء والمؤسسات والمجتمع المحلي، والتنسيق والتواصل بما يدعم برامج المؤسسة ومبادراتها ويعزز حضورها المجتمعي.',
       image: '/images/teamMembers/Duha.png',
     },
-
-
 
     {
       id: 9,
@@ -137,10 +129,9 @@ export default function TeamPage() {
       role: 'Program Director',
       roleAr: 'مدير البرامج',
       description: 'Program Director at PalGives – Youth Empowerment (Royana), supporting the planning and implementation of its programs and initiatives.',
-      descriptionAr: 'مدير البرامج في مؤسسة مؤسسة فلسطين لتمكين الشباب ، ويساهم في التخطيط وتنفيذ برامج المؤسسة ومبادراتها.',
+      descriptionAr: 'مدير البرامج في مؤسسة بال غيفز لتمكين الشباب (رويانا)، ويساهم في التخطيط وتنفيذ برامج المؤسسة ومبادراتها.',
       image: '/images/teamMembers/Baher_2_img.jpg',
     },
-
 
     {
       id: 10,
@@ -151,10 +142,9 @@ export default function TeamPage() {
       description:
         'Leads and follows up on the work of the Cultural Committee at PalGives – Youth Empowerment (Royana), contributing to the development and implementation of cultural programs and activities and encouraging youth participation in cultural and community initiatives.',
       descriptionAr:
-        'يتولى إدارة ومتابعة أعمال اللجنة الثقافية في مؤسسة PalGives – Youth Empowerment (Royana) – لتمكين الشباب، والمساهمة في إعداد وتنفيذ الأنشطة والبرامج الثقافية، وتعزيز مشاركة الشباب في المبادرات الثقافية والمجتمعية.',
+        'يتولى إدارة ومتابعة أعمال اللجنة الثقافية في مؤسسة بال غيفز لتمكين الشباب (رويانا)، والمساهمة في إعداد وتنفيذ الأنشطة والبرامج الثقافية، وتعزيز مشاركة الشباب في المبادرات الثقافية والمجتمعية.',
       image: '/images/teamMembers/Imad.jpeg',
     },
-
 
     {
       id: 11,
@@ -165,7 +155,7 @@ export default function TeamPage() {
       description:
         'Coordinates and follows up with youth groups at PalGives – Youth Empowerment (Royana), organizing their participation in programs and initiatives while promoting teamwork, leadership, and community engagement among young people.',
       descriptionAr:
-        'يساهم في تنسيق ومتابعة المجموعات الشبابية في مؤسسة PalGives – Youth Empowerment (Royana) – لتمكين الشباب، وتنظيم مشاركتهم في البرامج والمبادرات، وتعزيز روح العمل الجماعي والقيادة والمشاركة المجتمعية لدى الشباب.',
+        'يساهم في تنسيق ومتابعة المجموعات الشبابية في مؤسسة بال غيفز لتمكين الشباب (رويانا)، وتنظيم مشاركتهم في البرامج والمبادرات، وتعزيز روح العمل الجماعي والقيادة والمشاركة المجتمعية لدى الشباب.',
       image: '/images/teamMembers/Omar.jpeg',
     },
 
@@ -178,9 +168,10 @@ export default function TeamPage() {
       description:
         'Contributes to developing and managing software solutions and digital networks at PalGives – Youth Empowerment (Royana), supporting the organization’s digital transformation and strengthening its technical infrastructure and programs.',
       descriptionAr:
-        'يساهم في تطوير وإدارة الحلول البرمجية والشبكات الرقمية في مؤسسة PalGives – Youth Empowerment (Royana) – لتمكين الشباب، ودعم التحول الرقمي وتعزيز البنية التقنية للمؤسسة وبرامجها.',
+        'يساهم في تطوير وإدارة الحلول البرمجية والشبكات الرقمية في مؤسسة بال غيفز لتمكين الشباب (رويانا)، ودعم التحول الرقمي وتعزيز البنية التقنية للمؤسسة وبرامجها.',
       image: '/images/teamMembers/Naji.jpeg',
     },
+
     {
       id: 14,
       name: 'Ms. Reem Al-Salaymeh',
@@ -188,13 +179,11 @@ export default function TeamPage() {
       role: 'Project Coordinator',
       roleAr: 'منسقة المشاريع',
       description:
-        'Coordinates and follows up on PalGives projects and programs, contributing to the organization and implementation of activities and following up with teams and partners to strengthen the quality and impact of programs for the community and youth.',
+        'Coordinates and follows up on PalGives – Youth Empowerment (Royana) projects and programs, contributing to the organization and implementation of activities and following up with teams and partners to strengthen the quality and impact of programs for the community and youth.',
       descriptionAr:
-        'تتولى السيدة ريم السلايمة تنسيق ومتابعة مشاريع وبرامج مؤسسة PalGives – لتمكين الشباب، والمساهمة في تنظيم وتنفيذ الأنشطة، ومتابعة فرق العمل والشركاء، بما يعزز جودة البرامج وأثرها في المجتمع والشباب.',
+        'تتولى السيدة ريم السلايمة تنسيق ومتابعة مشاريع وبرامج مؤسسة بال غيفز لتمكين الشباب (رويانا)، والمساهمة في تنظيم وتنفيذ الأنشطة، ومتابعة فرق العمل والشركاء، بما يعزز جودة البرامج وأثرها في المجتمع والشباب.',
       image: '/images/teamMembers/Reem.jpeg',
     },
-
-
 
     {
       id: 15,
@@ -203,9 +192,9 @@ export default function TeamPage() {
       role: 'Volunteer Coordinator',
       roleAr: 'منسق المتطوعين',
       description:
-        'Volunteer Coordinator at PalGives, responsible for recruiting, organizing, and following up with volunteers. He supports youth engagement in programs, activities, and community initiatives, helping strengthen a culture of volunteering, giving, and youth empowerment.',
+        'Volunteer Coordinator at PalGives – Youth Empowerment (Royana), responsible for recruiting, organizing, and following up with volunteers. He supports youth engagement in programs, activities, and community initiatives, helping strengthen a culture of volunteering, giving, and youth empowerment.',
       descriptionAr:
-        'منسق المتطوعين في مؤسسة مؤسسة فلسطين لتمكين الشباب ، ويساهم في استقطاب وتنظيم ومتابعة المتطوعين، وتعزيز مشاركتهم في البرامج والأنشطة والمبادرات المجتمعية، بما يدعم ثقافة التطوع والعطاء وتمكين الشباب.',
+        'منسق المتطوعين في مؤسسة بال غيفز لتمكين الشباب (رويانا)، ويساهم في استقطاب وتنظيم ومتابعة المتطوعين، وتعزيز مشاركتهم في البرامج والأنشطة والمبادرات المجتمعية، بما يدعم ثقافة التطوع والعطاء وتمكين الشباب.',
       image: '/images/teamMembers/Mahmoud.jpg',
     },
 
@@ -216,14 +205,11 @@ export default function TeamPage() {
       role: 'Media & Digital Production Officer',
       roleAr: 'مسؤول الإنتاج الإعلامي والرقمي',
       description:
-        'Media & Digital Production Officer at PalGives, contributing to the management and production of the organization’s media and digital content, documenting its activities and initiatives, and strengthening PalGives’ presence and mission of youth empowerment across digital platforms.',
+        'Media & Digital Production Officer at PalGives – Youth Empowerment (Royana), contributing to the management and production of the organization’s media and digital content, documenting its activities and initiatives, and strengthening PalGives – Youth Empowerment (Royana)’s presence and mission of youth empowerment across digital platforms.',
       descriptionAr:
-        'مسؤول الإنتاج الإعلامي والرقمي في مؤسسة مؤسسة فلسطين لتمكين الشباب ، ويساهم في إدارة وإنتاج المحتوى الإعلامي والرقمي للمؤسسة، وتوثيق أنشطتها ومبادراتها، وتعزيز حضور مؤسسة مؤسسة فلسطين لتمكين الشباب  ورسالتها في تمكين الشباب عبر المنصات الرقمية.',
+        'مسؤول الإنتاج الإعلامي والرقمي في مؤسسة بال غيفز لتمكين الشباب (رويانا)، ويساهم في إدارة وإنتاج المحتوى الإعلامي والرقمي للمؤسسة، وتوثيق أنشطتها ومبادراتها، وتعزيز حضور مؤسسة بال غيفز لتمكين الشباب (رويانا) ورسالتها في تمكين الشباب عبر المنصات الرقمية.',
       image: '/images/teamMembers/Amjad.jpg',
     },
-
-
-
   ];
 
   return (

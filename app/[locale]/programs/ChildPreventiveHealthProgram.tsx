@@ -34,8 +34,7 @@ const content = {
     at: isArabic ? 'في' : 'at',
 
     overviewDescription: isArabic
-      ? 'مؤسسة فلسطين لتمكين الشباب   على تقديم الدعم الطبي الاستباقي، والتثقيف الصحي، والتدخلات المبكرة. ومن خلال الشراكة مع المتخصصين في المجال الطبي والمجتمعات المحلية، نعمل على حماية الأطفال من الأمراض التي يمكن الوقاية منها وتشجيع العادات الصحية التي تستمر مدى الحياة.'
-      : 'focuses on proactive medical support, health education, and early interventions. By partnering with medical professionals and local communities, we safeguard children against preventable illnesses and encourage lifelong wellness habits.',
+? 'مؤسسة بال غيفز لتمكين الشباب (رويانا) على تقديم الدعم الطبي الاستباقي، والتثقيف الصحي، والتدخلات المبكرة. ومن خلال الشراكة مع المتخصصين في المجال الطبي والمجتمعات المحلية، نعمل على حماية الأطفال من الأمراض التي يمكن الوقاية منها وتشجيع العادات الصحية التي تستمر مدى الحياة.'      : 'focuses on proactive medical support, health education, and early interventions. By partnering with medical professionals and local communities, we safeguard children against preventable illnesses and encourage lifelong wellness habits.',
 
     programGoals: isArabic ? 'أهداف البرنامج' : 'Program Goals',
 
@@ -164,8 +163,7 @@ const content = {
       : 'Support Child Health Today',
 
     copyright: isArabic
-      ? 'مبادرة تمكين الشباب. جميع الحقوق محفوظة. -2024–2026 مؤسسة فلسطين لتمكين الشباب  ©'
-      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives – Youth Empowerment (Royana) ©',
+? 'مبادرة تمكين الشباب. جميع الحقوق محفوظة. - 2024–2026 مؤسسة بال غيفز لتمكين الشباب (رويانا) ©'      : 'Youth Empowerment Initiative. All Rights Reserved. -2024–2026 PalGives – Youth Empowerment (Royana) ©',
   };
   const donateHref = isArabic ? '/ar/donate' : '/en/donate';
 

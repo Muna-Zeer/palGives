@@ -91,8 +91,8 @@ export default function EducationProgram() {
 
     impact: isArabic ? 'الأثر' : 'Impact',
 
-    impactIntro: isArabic
-      ? 'من خلال هذا البرنامج، تساعد مؤسسة فلسطين لتمكين الشباب  الشباب على:'
+  impactIntro: isArabic
+      ? 'من خلال هذا البرنامج، تساعد مؤسسة بال غيفز لتمكين الشباب (رويانا) الشباب على:'
       : 'Through this program, PalGives – Youth Empowerment (Royana) helps youth:',
 
     improveAcademic: isArabic
@@ -119,10 +119,9 @@ export default function EducationProgram() {
       ? 'كن جزءًا من التغيير!'
       : 'Be a part of the change!',
 
-    joinDescription: isArabic
-      ? 'ادعم مؤسسة فلسطين لتمكين الشباب  في خلق مستقبل أكثر إشراقًا للشباب الفلسطيني. تساهم مساهمتك في تمكين الأطفال من التعلم والنمو واكتشاف كامل إمكاناتهم، طالبًا بعد طالب.'
+   joinDescription: isArabic
+      ? 'ادعم مؤسسة بال غيفز لتمكين الشباب (رويانا) في خلق مستقبل أكثر إشراقًا للشباب الفلسطيني. تساهم مساهمتك في تمكين الأطفال من التعلم والنمو واكتشاف كامل إمكاناتهم، طالبًا بعد طالب.'
       : 'Support PalGives – Youth Empowerment (Royana) in creating brighter futures for Palestinian youth. Your contribution empowers children to learn, grow, and unlock their full potential—one student at a time.',
-
     learnGrow: isArabic
       ? 'التعلم والنمو واكتشاف كامل إمكاناتهم'
       : 'learn, grow, and unlock their full potential',
@@ -187,7 +186,7 @@ export default function EducationProgram() {
                 className="font-bold text-slate-900 notranslate"
                 translate="no"
               >
-                PalGives – Youth Empowerment (Royana)
+                PalGives
               </span>
 
               {content.overviewText}
@@ -366,7 +365,7 @@ export default function EducationProgram() {
                 className="font-bold text-slate-900 notranslate"
                 translate="no"
               >
-                PalGives – Youth Empowerment (Royana)
+                PalGives
               </span>
 
               {isArabic
